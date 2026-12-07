@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel adoev="2026" csempeMod="MENU" id="26110" info="Igénylőlap az államháztartással szembeni gyakorított, illetve egyszeri támogatási előleg igényléséhez" mainDocumentId="26110" major="3" minor="0" mukodesiMod="NORMAL" name="26110" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Igénylőlap az államháztartással szembeni gyakorított, illetve egyszeri támogatási előleg igényléséhez" webName="26110" webOnell="false">
+<WebUIModel adoev="2026" csempeMod="MENU" id="26110" info="Igénylőlap az államháztartással szembeni gyakorított, illetve egyszeri támogatási előleg igényléséhez" mainDocumentId="26110" major="4" minor="0" mukodesiMod="NORMAL" name="26110" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Igénylőlap az államháztartással szembeni gyakorított, illetve egyszeri támogatási előleg igényléséhez" webName="26110" webOnell="false">
     <Form id="26110" name="26110" webDefaultLength="4" webInfo="Igénylőlap az államháztartással szembeni gyakorított, illetve egyszeri támogatási előleg igényléséhez" webName="26110">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -6965,68 +6965,67 @@
             </TileMenus>
         </Menu>
         <Message id="1" msgLevel="warning">
-            <CalcId>18259</CalcId>
             <CalcId>18258</CalcId>
+            <CalcId>18268</CalcId>
             <CalcId>14172</CalcId>
-            <CalcId>18255</CalcId>
             <Msg>[ÁTVEZETÉSI ÉS KIUTALÁSI KÉRELEM] Az "Átvezetési és kiutalási kérelem" mezőcsoport csak akkor tölthető ki, ha az "átvezetési kérelem mellékelve" kódkocka kitöltött a "Kiutalási adatok" mezőcsoportban. (Hibakód=&lt;M217&gt;)</Msg>
         </Message>
         <Message id="2" msgLevel="error">
-            <CalcId>101000</CalcId>
+            <CalcId>18254</CalcId>
             <Msg>Kikapcsolt állapotban van "A program kezelje a számított mezőket" funkció! A program helyes működéséhez kérjük, hogy kapcsolja be a "Kitöltő beállításai" menüpontban - a "Dokumentum szintű beállítások" rovatban - "A program kezelje a számított mezőket" funkciót. (Hibakód=&lt;M013&gt;)</Msg>
         </Message>
         <Message id="3" msgLevel="error">
-            <CalcId>101001</CalcId>
-            <CalcId>101002</CalcId>
-            <CalcId>101003</CalcId>
-            <CalcId>101004</CalcId>
-            <CalcId>101005</CalcId>
-            <CalcId>101006</CalcId>
-            <CalcId>101007</CalcId>
-            <CalcId>101008</CalcId>
-            <CalcId>101009</CalcId>
-            <CalcId>101010</CalcId>
-            <CalcId>101011</CalcId>
-            <CalcId>101012</CalcId>
-            <CalcId>101013</CalcId>
-            <CalcId>101014</CalcId>
-            <CalcId>101015</CalcId>
-            <CalcId>101016</CalcId>
-            <CalcId>101017</CalcId>
-            <CalcId>101018</CalcId>
-            <CalcId>101019</CalcId>
-            <CalcId>101020</CalcId>
-            <CalcId>101021</CalcId>
-            <CalcId>101022</CalcId>
-            <CalcId>101023</CalcId>
-            <CalcId>101024</CalcId>
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <CalcId>100004</CalcId>
+            <CalcId>100005</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100007</CalcId>
+            <CalcId>100008</CalcId>
+            <CalcId>100009</CalcId>
+            <CalcId>100010</CalcId>
+            <CalcId>100011</CalcId>
+            <CalcId>100012</CalcId>
+            <CalcId>100013</CalcId>
+            <CalcId>100014</CalcId>
+            <CalcId>100015</CalcId>
+            <CalcId>100016</CalcId>
+            <CalcId>100017</CalcId>
+            <CalcId>100018</CalcId>
+            <CalcId>100019</CalcId>
+            <CalcId>100020</CalcId>
+            <CalcId>100021</CalcId>
+            <CalcId>100022</CalcId>
+            <CalcId>100023</CalcId>
+            <CalcId>100024</CalcId>
             <Msg>Az átvezetési mezőcsoportban az Ön által megadott határozatszám hibás. (Hibakód=&lt;v021&gt;)</Msg>
         </Message>
         <Message id="4" msgLevel="error">
-            <CalcId>101025</CalcId>
-            <CalcId>101026</CalcId>
-            <CalcId>101027</CalcId>
-            <CalcId>101028</CalcId>
-            <CalcId>101029</CalcId>
-            <CalcId>101030</CalcId>
-            <CalcId>101031</CalcId>
-            <CalcId>101032</CalcId>
-            <CalcId>101033</CalcId>
-            <CalcId>101034</CalcId>
-            <CalcId>101035</CalcId>
-            <CalcId>101036</CalcId>
-            <CalcId>101037</CalcId>
-            <CalcId>101038</CalcId>
-            <CalcId>101039</CalcId>
-            <CalcId>101040</CalcId>
-            <CalcId>101041</CalcId>
-            <CalcId>101042</CalcId>
-            <CalcId>101043</CalcId>
-            <CalcId>101044</CalcId>
-            <CalcId>101045</CalcId>
-            <CalcId>101046</CalcId>
-            <CalcId>101047</CalcId>
-            <CalcId>101048</CalcId>
+            <CalcId>100025</CalcId>
+            <CalcId>100026</CalcId>
+            <CalcId>100027</CalcId>
+            <CalcId>100028</CalcId>
+            <CalcId>100029</CalcId>
+            <CalcId>100030</CalcId>
+            <CalcId>100031</CalcId>
+            <CalcId>100032</CalcId>
+            <CalcId>100033</CalcId>
+            <CalcId>100034</CalcId>
+            <CalcId>100035</CalcId>
+            <CalcId>100036</CalcId>
+            <CalcId>100037</CalcId>
+            <CalcId>100038</CalcId>
+            <CalcId>100039</CalcId>
+            <CalcId>100040</CalcId>
+            <CalcId>100041</CalcId>
+            <CalcId>100042</CalcId>
+            <CalcId>100043</CalcId>
+            <CalcId>100044</CalcId>
+            <CalcId>100045</CalcId>
+            <CalcId>100046</CalcId>
+            <CalcId>100047</CalcId>
+            <CalcId>100048</CalcId>
             <CalcId>263</CalcId>
             <CalcId>263</CalcId>
             <CalcId>263</CalcId>
@@ -7074,30 +7073,30 @@
             <Msg>Az átvezetési mezőcsoportban a terhelendő oldalon az "adónem főbizonylati sorszáma", az "adónem kód" és az  "összeg forintban" mezőkben együttesen kell adatnak szerepelnie. (Hibakód=&lt;v105&gt;)</Msg>
         </Message>
         <Message id="5" msgLevel="error">
-            <CalcId>101049</CalcId>
-            <CalcId>101050</CalcId>
-            <CalcId>101051</CalcId>
-            <CalcId>101052</CalcId>
-            <CalcId>101053</CalcId>
-            <CalcId>101054</CalcId>
-            <CalcId>101055</CalcId>
-            <CalcId>101056</CalcId>
-            <CalcId>101057</CalcId>
-            <CalcId>101058</CalcId>
-            <CalcId>101059</CalcId>
-            <CalcId>101060</CalcId>
-            <CalcId>101061</CalcId>
-            <CalcId>101062</CalcId>
-            <CalcId>101063</CalcId>
-            <CalcId>101064</CalcId>
-            <CalcId>101065</CalcId>
-            <CalcId>101066</CalcId>
-            <CalcId>101067</CalcId>
-            <CalcId>101068</CalcId>
-            <CalcId>101069</CalcId>
-            <CalcId>101070</CalcId>
-            <CalcId>101071</CalcId>
-            <CalcId>101072</CalcId>
+            <CalcId>100049</CalcId>
+            <CalcId>100050</CalcId>
+            <CalcId>100051</CalcId>
+            <CalcId>100052</CalcId>
+            <CalcId>100053</CalcId>
+            <CalcId>100054</CalcId>
+            <CalcId>100055</CalcId>
+            <CalcId>100056</CalcId>
+            <CalcId>100057</CalcId>
+            <CalcId>100058</CalcId>
+            <CalcId>100059</CalcId>
+            <CalcId>100060</CalcId>
+            <CalcId>100061</CalcId>
+            <CalcId>100062</CalcId>
+            <CalcId>100063</CalcId>
+            <CalcId>100064</CalcId>
+            <CalcId>100065</CalcId>
+            <CalcId>100066</CalcId>
+            <CalcId>100067</CalcId>
+            <CalcId>100068</CalcId>
+            <CalcId>100069</CalcId>
+            <CalcId>100070</CalcId>
+            <CalcId>100071</CalcId>
+            <CalcId>100072</CalcId>
             <CalcId>17998</CalcId>
             <CalcId>17998</CalcId>
             <CalcId>17998</CalcId>
@@ -7145,274 +7144,274 @@
             <Msg>Az átvezetési mezőcsoportban az "Adónem kód" és "Összeg forintban" mezőkben együttesen kell adatnak szerepelnie. (Hibakód=&lt;v106&gt;)</Msg>
         </Message>
         <Message id="6" msgLevel="error">
-            <CalcId>101073</CalcId>
+            <CalcId>17969</CalcId>
             <Msg>Az átvezetési mezőcsoportban a terhelendő adónemre beírt szumma értéknek meg kell egyeznie a főbizonylat megfelelő adónemén szereplő VISSZAIGÉNYELHETŐ összeggel! KIVÉVE a faktorálási szerződés keretében más részére kiutalni kért összeg levonása után fennmaradó, saját részre visszaigényelhető adó. (Hibakód=&lt;v108&gt;)</Msg>
         </Message>
         <Message id="7" msgLevel="error">
-            <CalcId>101074</CalcId>
-            <CalcId>101075</CalcId>
-            <CalcId>101076</CalcId>
-            <CalcId>101077</CalcId>
-            <CalcId>101078</CalcId>
-            <CalcId>101079</CalcId>
-            <CalcId>101080</CalcId>
-            <CalcId>101081</CalcId>
-            <CalcId>101082</CalcId>
-            <CalcId>101083</CalcId>
-            <CalcId>101084</CalcId>
-            <CalcId>101085</CalcId>
-            <CalcId>101086</CalcId>
-            <CalcId>101087</CalcId>
-            <CalcId>101088</CalcId>
-            <CalcId>101089</CalcId>
-            <CalcId>101090</CalcId>
-            <CalcId>101091</CalcId>
-            <CalcId>101092</CalcId>
-            <CalcId>101093</CalcId>
-            <CalcId>101094</CalcId>
-            <CalcId>101095</CalcId>
-            <CalcId>101096</CalcId>
-            <CalcId>101097</CalcId>
+            <CalcId>100073</CalcId>
+            <CalcId>100074</CalcId>
+            <CalcId>100075</CalcId>
+            <CalcId>100076</CalcId>
+            <CalcId>100077</CalcId>
+            <CalcId>100078</CalcId>
+            <CalcId>100079</CalcId>
+            <CalcId>100080</CalcId>
+            <CalcId>100081</CalcId>
+            <CalcId>100082</CalcId>
+            <CalcId>100083</CalcId>
+            <CalcId>100084</CalcId>
+            <CalcId>100085</CalcId>
+            <CalcId>100086</CalcId>
+            <CalcId>100087</CalcId>
+            <CalcId>100088</CalcId>
+            <CalcId>100089</CalcId>
+            <CalcId>100090</CalcId>
+            <CalcId>100091</CalcId>
+            <CalcId>100092</CalcId>
+            <CalcId>100093</CalcId>
+            <CalcId>100094</CalcId>
+            <CalcId>100095</CalcId>
+            <CalcId>100096</CalcId>
             <Msg>Az átvezetési mezőcsoportban ha a jóváirandó "Adónem kód" mezőben 902, 910, 956 adónem kód szerepel, akkor a  "Határozatszám" mezőben a határozatszám kitöltése kötelező (Hibakód=&lt;v114&gt;)</Msg>
         </Message>
         <Message id="8" msgLevel="error">
-            <CalcId>101098</CalcId>
+            <CalcId>14174</CalcId>
             <Msg>[Nyomtatvány] Kérem, adja meg a 17/R bizonylat vonalkódját/vonalkódjait, amennyiben történt részutalás, ellenkező esetben ne töltse ki a Részutalás mezőt! A 17/R vonalkód mezőket oszlop folytonosan kell kitölteni. Egy vonalkód csak egyszer szerepelhet. (Hibakód=&lt;1050656/z019&gt;)</Msg>
         </Message>
         <Message id="9" msgLevel="error">
-            <CalcId>101099</CalcId>
+            <CalcId>182</CalcId>
             <Msg>[Nyomtatvány] [TAM] Legalább egy sort kötelező kitölteni. (Hibakód=&lt;1050637/M101&gt;)</Msg>
         </Message>
         <Message id="10" msgLevel="error">
-            <CalcId>101100</CalcId>
+            <CalcId>18214</CalcId>
             <Msg>[ÁTVEZETÉSI ÉS KIUTALÁSI KÉRELEM] Egy főbizonylati sorszámhoz tartozó adónem kód pár csak egyszer szerepelhet, kivéve ha az azonos adónem kód párokhoz tartozó határozatszámok különböznek. (Hibakód=&lt;M211&gt;)</Msg>
         </Message>
         <Message id="11" msgLevel="error">
-            <CalcId>101101</CalcId>
+            <CalcId>17977</CalcId>
             <Msg>[ÁTVEZETÉSI ÉS KIUTALÁSI KÉRELEM] Ha van visszaigényelhető összeg a "TÁMOGATÁSOK IGÉNYLÉSE" menüpontban, és átvezetési kérelemet töltött ki, akkor valamennyi, a "TÁMOGATÁSOK IGÉNYLÉSE" menüpontban szereplő, visszaigényelhető összeget tartalmazó adónemről rendelkezni kell az "ÁTVEZETÉSI ÉS KIUTALÁSI KÉRELEM menüpontban, függetlenül attól, hogy csak egy adónemről kér átvezetést.  (Hibakód=&lt;M218&gt;)</Msg>
         </Message>
         <Message id="12" msgLevel="error">
-            <CalcId>101102</CalcId>
-            <CalcId>101103</CalcId>
+            <CalcId>17978</CalcId>
+            <CalcId>17979</CalcId>
             <Msg>[Nyomtatvány] Nem jó bárkód. (Hibakód=&lt;1050474/M068&gt;)</Msg>
         </Message>
         <Message id="13" msgLevel="error">
-            <CalcId>101104</CalcId>
-            <CalcId>101105</CalcId>
-            <CalcId>101106</CalcId>
-            <CalcId>101107</CalcId>
-            <CalcId>101108</CalcId>
-            <CalcId>101109</CalcId>
-            <CalcId>101110</CalcId>
-            <CalcId>101111</CalcId>
-            <CalcId>101112</CalcId>
-            <CalcId>101113</CalcId>
-            <CalcId>101114</CalcId>
-            <CalcId>101115</CalcId>
-            <CalcId>101116</CalcId>
-            <CalcId>101117</CalcId>
-            <CalcId>101118</CalcId>
-            <CalcId>101119</CalcId>
-            <CalcId>101120</CalcId>
-            <CalcId>101121</CalcId>
-            <CalcId>101122</CalcId>
-            <CalcId>101123</CalcId>
-            <CalcId>101124</CalcId>
-            <CalcId>101125</CalcId>
-            <CalcId>101126</CalcId>
-            <CalcId>101127</CalcId>
-            <CalcId>101152</CalcId>
-            <CalcId>101153</CalcId>
-            <CalcId>101154</CalcId>
-            <CalcId>101155</CalcId>
-            <CalcId>101156</CalcId>
-            <CalcId>101157</CalcId>
-            <CalcId>101158</CalcId>
-            <CalcId>101159</CalcId>
-            <CalcId>101160</CalcId>
-            <CalcId>101161</CalcId>
-            <CalcId>101162</CalcId>
-            <CalcId>101163</CalcId>
-            <CalcId>101164</CalcId>
-            <CalcId>101165</CalcId>
-            <CalcId>101166</CalcId>
-            <CalcId>101167</CalcId>
-            <CalcId>101168</CalcId>
-            <CalcId>101169</CalcId>
-            <CalcId>101170</CalcId>
-            <CalcId>101171</CalcId>
-            <CalcId>101172</CalcId>
-            <CalcId>101173</CalcId>
-            <CalcId>101174</CalcId>
-            <CalcId>101175</CalcId>
+            <CalcId>100097</CalcId>
+            <CalcId>100098</CalcId>
+            <CalcId>100099</CalcId>
+            <CalcId>100100</CalcId>
+            <CalcId>100101</CalcId>
+            <CalcId>100102</CalcId>
+            <CalcId>100103</CalcId>
+            <CalcId>100104</CalcId>
+            <CalcId>100105</CalcId>
+            <CalcId>100106</CalcId>
+            <CalcId>100107</CalcId>
+            <CalcId>100108</CalcId>
+            <CalcId>100109</CalcId>
+            <CalcId>100110</CalcId>
+            <CalcId>100111</CalcId>
+            <CalcId>100112</CalcId>
+            <CalcId>100113</CalcId>
+            <CalcId>100114</CalcId>
+            <CalcId>100115</CalcId>
+            <CalcId>100116</CalcId>
+            <CalcId>100117</CalcId>
+            <CalcId>100118</CalcId>
+            <CalcId>100119</CalcId>
+            <CalcId>100120</CalcId>
+            <CalcId>100145</CalcId>
+            <CalcId>100146</CalcId>
+            <CalcId>100147</CalcId>
+            <CalcId>100148</CalcId>
+            <CalcId>100149</CalcId>
+            <CalcId>100150</CalcId>
+            <CalcId>100151</CalcId>
+            <CalcId>100152</CalcId>
+            <CalcId>100153</CalcId>
+            <CalcId>100154</CalcId>
+            <CalcId>100155</CalcId>
+            <CalcId>100156</CalcId>
+            <CalcId>100157</CalcId>
+            <CalcId>100158</CalcId>
+            <CalcId>100159</CalcId>
+            <CalcId>100160</CalcId>
+            <CalcId>100161</CalcId>
+            <CalcId>100162</CalcId>
+            <CalcId>100163</CalcId>
+            <CalcId>100164</CalcId>
+            <CalcId>100165</CalcId>
+            <CalcId>100166</CalcId>
+            <CalcId>100167</CalcId>
+            <CalcId>100168</CalcId>
             <Msg>[ÁTVEZETÉSI ÉS KIUTALÁSI KÉRELEM] A terhelendő összeg rovatában, és a jóváírandó összeg rovatában a beírt összegnek legalább 4 számjegyűnek kell lenni (forintban töltendő ki). (Hibakód=&lt;M215&gt;)</Msg>
         </Message>
         <Message id="14" msgLevel="error">
-            <CalcId>101128</CalcId>
-            <CalcId>101129</CalcId>
-            <CalcId>101130</CalcId>
-            <CalcId>101131</CalcId>
-            <CalcId>101132</CalcId>
-            <CalcId>101133</CalcId>
-            <CalcId>101134</CalcId>
-            <CalcId>101135</CalcId>
-            <CalcId>101136</CalcId>
-            <CalcId>101137</CalcId>
-            <CalcId>101138</CalcId>
-            <CalcId>101139</CalcId>
-            <CalcId>101140</CalcId>
-            <CalcId>101141</CalcId>
-            <CalcId>101142</CalcId>
-            <CalcId>101143</CalcId>
-            <CalcId>101144</CalcId>
-            <CalcId>101145</CalcId>
-            <CalcId>101146</CalcId>
-            <CalcId>101147</CalcId>
-            <CalcId>101148</CalcId>
-            <CalcId>101149</CalcId>
-            <CalcId>101150</CalcId>
-            <CalcId>101151</CalcId>
+            <CalcId>100121</CalcId>
+            <CalcId>100122</CalcId>
+            <CalcId>100123</CalcId>
+            <CalcId>100124</CalcId>
+            <CalcId>100125</CalcId>
+            <CalcId>100126</CalcId>
+            <CalcId>100127</CalcId>
+            <CalcId>100128</CalcId>
+            <CalcId>100129</CalcId>
+            <CalcId>100130</CalcId>
+            <CalcId>100131</CalcId>
+            <CalcId>100132</CalcId>
+            <CalcId>100133</CalcId>
+            <CalcId>100134</CalcId>
+            <CalcId>100135</CalcId>
+            <CalcId>100136</CalcId>
+            <CalcId>100137</CalcId>
+            <CalcId>100138</CalcId>
+            <CalcId>100139</CalcId>
+            <CalcId>100140</CalcId>
+            <CalcId>100141</CalcId>
+            <CalcId>100142</CalcId>
+            <CalcId>100143</CalcId>
+            <CalcId>100144</CalcId>
             <Msg>[ÁTVEZETÉSI ÉS KIUTALÁSI KÉRELEM] Egy főbizonylat-sorszámú adónemről nem lehet több sorban kiutalást kérni! (Hibakód=&lt;M212&gt;)</Msg>
         </Message>
         <Message id="15" msgLevel="error">
-            <CalcId>101176</CalcId>
-            <CalcId>101177</CalcId>
-            <CalcId>101178</CalcId>
-            <CalcId>101179</CalcId>
-            <CalcId>101180</CalcId>
-            <CalcId>101181</CalcId>
-            <CalcId>101182</CalcId>
-            <CalcId>101183</CalcId>
-            <CalcId>101184</CalcId>
-            <CalcId>101185</CalcId>
-            <CalcId>101186</CalcId>
-            <CalcId>101187</CalcId>
-            <CalcId>101188</CalcId>
-            <CalcId>101189</CalcId>
-            <CalcId>101190</CalcId>
-            <CalcId>101191</CalcId>
-            <CalcId>101192</CalcId>
-            <CalcId>101193</CalcId>
-            <CalcId>101194</CalcId>
-            <CalcId>101195</CalcId>
-            <CalcId>101196</CalcId>
-            <CalcId>101197</CalcId>
-            <CalcId>101198</CalcId>
-            <CalcId>101199</CalcId>
+            <CalcId>100169</CalcId>
+            <CalcId>100170</CalcId>
+            <CalcId>100171</CalcId>
+            <CalcId>100172</CalcId>
+            <CalcId>100173</CalcId>
+            <CalcId>100174</CalcId>
+            <CalcId>100175</CalcId>
+            <CalcId>100176</CalcId>
+            <CalcId>100177</CalcId>
+            <CalcId>100178</CalcId>
+            <CalcId>100179</CalcId>
+            <CalcId>100180</CalcId>
+            <CalcId>100181</CalcId>
+            <CalcId>100182</CalcId>
+            <CalcId>100183</CalcId>
+            <CalcId>100184</CalcId>
+            <CalcId>100185</CalcId>
+            <CalcId>100186</CalcId>
+            <CalcId>100187</CalcId>
+            <CalcId>100188</CalcId>
+            <CalcId>100189</CalcId>
+            <CalcId>100190</CalcId>
+            <CalcId>100191</CalcId>
+            <CalcId>100192</CalcId>
             <Msg>[ÁTVEZETÉSI ÉS KIUTALÁSI KÉRELEM] Az "Átvezetési és kiutalási kérelem" mezőcsoportban a jóváirandó összeg nem lehet nagyobb mint a terhelendő összeg. Minden sorra igaz. (Hibakód=&lt;M219&gt;)</Msg>
         </Message>
         <Message id="16" msgLevel="error">
-            <CalcId>101200</CalcId>
+            <CalcId>14197</CalcId>
             <Msg>[Nyomtatvány] A bevallási időszak végdátuma nem lehet korábbi, mint a bevallási időszak kezdő dátuma. (Hibakód=&lt;1065667/n018&gt;)</Msg>
         </Message>
         <Message id="17" msgLevel="error">
-            <CalcId>101201</CalcId>
+            <CalcId>14198</CalcId>
             <Msg>[Nyomtatvány] [REVIZORI] Az RDAT lapon a Felszámolás jellege mező csak F3 kódú bevallás esetében tölthető ki!  (Hibakód=&lt;1050634/z021&gt;)</Msg>
         </Message>
         <Message id="18" msgLevel="error">
-            <CalcId>101202</CalcId>
+            <CalcId>14199</CalcId>
             <Msg>[Nyomtatvány] [REVIZORI] Az RDAT lapon a Felszámolás jellege mezőt F3 kódú bevallás esetében kötelező kitölteni!  (Hibakód=&lt;1050577/z022&gt;)</Msg>
         </Message>
         <Message id="19" msgLevel="error">
-            <CalcId>101203</CalcId>
+            <CalcId>18218</CalcId>
             <Msg>Az átvezetési mezőcsoportban a beírt adónem nem szerepel az aktuális számlaszámjegyzékben. (Hibakód=&lt;v001&gt;)</Msg>
         </Message>
         <Message id="20" msgLevel="error">
-            <CalcId>101204</CalcId>
+            <CalcId>18219</CalcId>
             <Msg>Az átvezetési mezőcsoportban egy adónemről nem lehet több sorban kiutalást kérni. (Hibakód=&lt;v003&gt;)</Msg>
         </Message>
         <Message id="21" msgLevel="error">
-            <CalcId>101205</CalcId>
+            <CalcId>18220</CalcId>
             <Msg>Az átvezetési mezőcsoportban egy adónempár csak egyszer szerepelhet. (Hibakód=&lt;v004&gt;)</Msg>
         </Message>
         <Message id="22" msgLevel="error">
-            <CalcId>101206</CalcId>
+            <CalcId>18221</CalcId>
             <Msg>Az átvezetési mezőcsoportban az a), b), d) oszlopokban együttesen kell adatnak szerepelnie. (Hibakód=&lt;v005&gt;)</Msg>
         </Message>
         <Message id="23" msgLevel="error">
-            <CalcId>101207</CalcId>
+            <CalcId>18222</CalcId>
             <Msg>Az átvezetési mezőcsoportban az e), g) oszlopokban együttesen kell adatnak szerepelnie. (Hibakód=&lt;v006&gt;)</Msg>
         </Message>
         <Message id="24" msgLevel="error">
-            <CalcId>101208</CalcId>
+            <CalcId>18224</CalcId>
             <Msg>Az átvezetési mezőcsoportban a terhelendő adónem összege = jóváírandó adónem összege + kiutalandó összeg. (Hibakód=&lt;v007&gt;)</Msg>
         </Message>
         <Message id="25" msgLevel="error">
-            <CalcId>101209</CalcId>
+            <CalcId>18225</CalcId>
             <Msg>Az átvezetési mezőcsoportban a terhelendő adónemre beírt szumma értéknek meg kell egyeznie a főbizonylat megfelelő adónemén szereplő VISSZAIGÉNYELHETŐ összeggel! KIVÉVE FAKTORÁLÁS! (Hibakód=&lt;v008&gt;)</Msg>
         </Message>
         <Message id="26" msgLevel="error">
-            <CalcId>101210</CalcId>
+            <CalcId>18230</CalcId>
             <Msg>Az átvezetési mezőcsoportban az Összesen sor = 01. sortól a 20. sorig a mezők összege. Igaz a d), g), h) oszlopokra. (Hibakód=&lt;v013&gt;)</Msg>
         </Message>
         <Message id="27" msgLevel="error">
-            <CalcId>101211</CalcId>
+            <CalcId>18227</CalcId>
             <Msg>Az átvezetési mezőcsoportban ha az e) oszlopban 902, 910, 956 adónem kód szerepel, akkor az i) oszlopban a határozatszám kitöltése kötelező. (Hibakód=&lt;v014&gt;)</Msg>
         </Message>
         <Message id="28" msgLevel="error">
-            <CalcId>101212</CalcId>
+            <CalcId>18226</CalcId>
             <Msg>Az átvezetési mezőcsoportban egy adónempár csak egyszer szerepelhet, kivéve ha az azonos adónempárokhoz tartozó határozatszámok különböznek. (Hibakód=&lt;v015&gt;)</Msg>
         </Message>
         <Message id="29" msgLevel="error">
-            <CalcId>101213</CalcId>
+            <CalcId>18223</CalcId>
             <Msg>Az átvezetési mezőcsoportban egy adónemről nem lehet több sorban kiutalást kérni. (Hibakód=&lt;v103&gt;)</Msg>
         </Message>
         <Message id="30" msgLevel="warning">
-            <CalcId>101214</CalcId>
+            <CalcId>18256</CalcId>
             <Msg>[Nyomtatvány] . (Hibakód=&lt;18256/&gt;)</Msg>
         </Message>
         <Message id="31" msgLevel="warning">
-            <CalcId>101215</CalcId>
-            <CalcId>101216</CalcId>
-            <CalcId>101217</CalcId>
-            <CalcId>101218</CalcId>
-            <CalcId>101219</CalcId>
-            <CalcId>101220</CalcId>
-            <CalcId>101221</CalcId>
-            <CalcId>101222</CalcId>
-            <CalcId>101223</CalcId>
-            <CalcId>101224</CalcId>
-            <CalcId>101225</CalcId>
-            <CalcId>101226</CalcId>
-            <CalcId>101227</CalcId>
-            <CalcId>101228</CalcId>
-            <CalcId>101229</CalcId>
-            <CalcId>101230</CalcId>
-            <CalcId>101231</CalcId>
-            <CalcId>101232</CalcId>
-            <CalcId>101233</CalcId>
-            <CalcId>101234</CalcId>
-            <CalcId>101235</CalcId>
-            <CalcId>101236</CalcId>
-            <CalcId>101237</CalcId>
-            <CalcId>101238</CalcId>
+            <CalcId>100193</CalcId>
+            <CalcId>100194</CalcId>
+            <CalcId>100195</CalcId>
+            <CalcId>100196</CalcId>
+            <CalcId>100197</CalcId>
+            <CalcId>100198</CalcId>
+            <CalcId>100199</CalcId>
+            <CalcId>100200</CalcId>
+            <CalcId>100201</CalcId>
+            <CalcId>100202</CalcId>
+            <CalcId>100203</CalcId>
+            <CalcId>100204</CalcId>
+            <CalcId>100205</CalcId>
+            <CalcId>100206</CalcId>
+            <CalcId>100207</CalcId>
+            <CalcId>100208</CalcId>
+            <CalcId>100209</CalcId>
+            <CalcId>100210</CalcId>
+            <CalcId>100211</CalcId>
+            <CalcId>100212</CalcId>
+            <CalcId>100213</CalcId>
+            <CalcId>100214</CalcId>
+            <CalcId>100215</CalcId>
+            <CalcId>100216</CalcId>
             <Msg>Az átvezetési mezőcsoportban a határozatszám 11111111111111.  (Hibakód=&lt;v022&gt;)</Msg>
         </Message>
         <Message id="32" msgLevel="warning">
-            <CalcId>101239</CalcId>
-            <CalcId>101240</CalcId>
-            <CalcId>101241</CalcId>
-            <CalcId>101242</CalcId>
-            <CalcId>101243</CalcId>
-            <CalcId>101244</CalcId>
-            <CalcId>101245</CalcId>
-            <CalcId>101246</CalcId>
-            <CalcId>101247</CalcId>
-            <CalcId>101248</CalcId>
-            <CalcId>101249</CalcId>
-            <CalcId>101250</CalcId>
-            <CalcId>101251</CalcId>
-            <CalcId>101252</CalcId>
-            <CalcId>101253</CalcId>
-            <CalcId>101254</CalcId>
-            <CalcId>101255</CalcId>
-            <CalcId>101256</CalcId>
-            <CalcId>101257</CalcId>
-            <CalcId>101258</CalcId>
-            <CalcId>101259</CalcId>
-            <CalcId>101260</CalcId>
-            <CalcId>101261</CalcId>
-            <CalcId>101262</CalcId>
+            <CalcId>100217</CalcId>
+            <CalcId>100218</CalcId>
+            <CalcId>100219</CalcId>
+            <CalcId>100220</CalcId>
+            <CalcId>100221</CalcId>
+            <CalcId>100222</CalcId>
+            <CalcId>100223</CalcId>
+            <CalcId>100224</CalcId>
+            <CalcId>100225</CalcId>
+            <CalcId>100226</CalcId>
+            <CalcId>100227</CalcId>
+            <CalcId>100228</CalcId>
+            <CalcId>100229</CalcId>
+            <CalcId>100230</CalcId>
+            <CalcId>100231</CalcId>
+            <CalcId>100232</CalcId>
+            <CalcId>100233</CalcId>
+            <CalcId>100234</CalcId>
+            <CalcId>100235</CalcId>
+            <CalcId>100236</CalcId>
+            <CalcId>100237</CalcId>
+            <CalcId>100238</CalcId>
+            <CalcId>100239</CalcId>
+            <CalcId>100240</CalcId>
             <CalcId>18203</CalcId>
             <CalcId>18203</CalcId>
             <CalcId>18203</CalcId>
@@ -7440,48 +7439,48 @@
             <Msg>Az átvezetési mezőcsoportban ha a "Határozatszám" mező kitöltött, akkor a jóváirandó "Adónem kód" mezőben kizárólag 902, 910, 914, 956 adónem kód szerepelhet. (Hibakód=&lt;v116&gt;)</Msg>
         </Message>
         <Message id="33" msgLevel="warning">
-            <CalcId>101263</CalcId>
-            <CalcId>101264</CalcId>
-            <CalcId>101265</CalcId>
-            <CalcId>101266</CalcId>
-            <CalcId>101267</CalcId>
-            <CalcId>101268</CalcId>
-            <CalcId>101269</CalcId>
-            <CalcId>101270</CalcId>
-            <CalcId>101271</CalcId>
-            <CalcId>101272</CalcId>
-            <CalcId>101273</CalcId>
-            <CalcId>101274</CalcId>
-            <CalcId>101275</CalcId>
-            <CalcId>101276</CalcId>
-            <CalcId>101277</CalcId>
-            <CalcId>101278</CalcId>
-            <CalcId>101279</CalcId>
-            <CalcId>101280</CalcId>
-            <CalcId>101281</CalcId>
-            <CalcId>101282</CalcId>
-            <CalcId>101283</CalcId>
-            <CalcId>101284</CalcId>
-            <CalcId>101285</CalcId>
-            <CalcId>101286</CalcId>
+            <CalcId>100241</CalcId>
+            <CalcId>100242</CalcId>
+            <CalcId>100243</CalcId>
+            <CalcId>100244</CalcId>
+            <CalcId>100245</CalcId>
+            <CalcId>100246</CalcId>
+            <CalcId>100247</CalcId>
+            <CalcId>100248</CalcId>
+            <CalcId>100249</CalcId>
+            <CalcId>100250</CalcId>
+            <CalcId>100251</CalcId>
+            <CalcId>100252</CalcId>
+            <CalcId>100253</CalcId>
+            <CalcId>100254</CalcId>
+            <CalcId>100255</CalcId>
+            <CalcId>100256</CalcId>
+            <CalcId>100257</CalcId>
+            <CalcId>100258</CalcId>
+            <CalcId>100259</CalcId>
+            <CalcId>100260</CalcId>
+            <CalcId>100261</CalcId>
+            <CalcId>100262</CalcId>
+            <CalcId>100263</CalcId>
+            <CalcId>100264</CalcId>
             <Msg>Az átvezetési mezőcsoportban a jóváírandó adónem oldalán 914-es adónemkód szerepel és a határozatszám nincs kitöltve. Amennyiben rendelkezik határozattal, akkor a "Hátározatszám" mezőben határozatszám feltüntetése kötelező. Ha 1063-as engedélytípussal rendelkezik, akkor a határozatszám kitöltése nem kötelező.  (Hibakód=&lt;v117&gt;)</Msg>
         </Message>
         <Message id="34" msgLevel="warning">
-            <CalcId>101287</CalcId>
+            <CalcId>18244</CalcId>
             <Msg>[Nyomtatvány] . (Hibakód=&lt;18244/&gt;)</Msg>
         </Message>
         <Message id="35" msgLevel="warning">
-            <CalcId>101288</CalcId>
+            <CalcId>18229</CalcId>
             <Msg>Az átvezetési mezőcsoportban ha az i) oszlop kitöltött, akkor az e) oszlopban kizárólag 902, 910, 914, 956 adónem kód szerepelhet. (Hibakód=&lt;v016&gt;)</Msg>
         </Message>
         <Message id="36" msgLevel="warning">
-            <CalcId>101289</CalcId>
+            <CalcId>18228</CalcId>
             <Msg>Az átvezetési mezőcsoportban a jóváírandó adónem oldalán 914-es adónemkód szerepel és a határozatszám nincs kitöltve. Amennyiben rendelkezik határozattal, akkor az i) oszlopban határozatszám feltüntetése kötelező. Ha 1063-as engedélytípussal rendelkezik, akkor a határozatszám kitöltése nem kötelező.  (Hibakód=&lt;v017&gt;)</Msg>
         </Message>
         <Message id="37" msgLevel="error">
-            <CalcId>101290</CalcId>
-            <CalcId>100002</CalcId>
-            <CalcId>100003</CalcId>
+            <CalcId>100265</CalcId>
+            <CalcId>100266</CalcId>
+            <CalcId>100267</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
         <Message id="38" msgLevel="error">
@@ -7651,7 +7650,7 @@
         </Message>
         <Message id="70" msgLevel="error">
             <CalcId>17984</CalcId>
-            <Msg>Ha az Átvezetési ls kiutalási kérelmet kitöltötte, akkor a "Kiutalási adatok" mezőcsoportban az átvezetési kérelmet jelölő kódkockát is jelölni kell. (Hibakód=&lt;M033&gt;)</Msg>
+            <Msg>Ha az Átvezetési ls kiutalási kérelmet kitöltötte, akkor a "Kiutalási adatok" mezőcsoportban az átvezetési kérelem mellékelve mező kötelezően kitöltendő. (Hibakód=&lt;M033&gt;)</Msg>
         </Message>
         <Message id="71" msgLevel="error">
             <CalcId>18246</CalcId>
@@ -7895,7 +7894,7 @@
             <CalcId>18237</CalcId>
             <CalcId>18260</CalcId>
             <CalcId>18237</CalcId>
-            <Msg>Ha a bevallási időszak havi (gyakorított támogatási előleg igénylés esetén) és ha több jogcímen (több sorban) van igénylés, akkor valamennyi sorban csak ugyanaz a kezdő dátum szerepelhet az "Az igénylés kezdő dátuma" rovatban.  A kezdő dátum csak a hónap 1,6,11,16,21,26 napja lehet.  Ha a negyedév kódkocka jelölt akkor a "TÁMOGATÁSOK IGÉNYLÉSE" menüpontban nem lehet kitöltött az "Az génylés kezdő napja" rovat. (Hibakód=&lt;M113&gt;)</Msg>
+            <Msg>Ha a bevallási időszak havi (gyakorított támogatási előleg igénylés esetén) és ha több jogcímen (több sorban) van igénylés, akkor valamennyi sorban csak ugyanaz a kezdő dátum szerepelhet az "Az igénylés kezdő dátuma" rovatban.  A kezdő dátum csak a hónap 1,6,11,16,21,26 napja lehet.  Ha a negyedév kódkocka mező kitöltött, akkor a "TÁMOGATÁSOK IGÉNYLÉSE" menüpontban nem lehet kitöltött az "Az génylés kezdő napja" rovat. (Hibakód=&lt;M113&gt;)</Msg>
         </Message>
         <Message id="78" msgLevel="error">
             <CalcId>18238</CalcId>
@@ -7938,7 +7937,7 @@
             <CalcId>18261</CalcId>
             <CalcId>18238</CalcId>
             <CalcId>18261</CalcId>
-            <Msg>Ha a bevallási időszak havi (gyakorított támogatási előleg igénylés esetén), az "Az igénylés kezdő napja" és az "Az igénylés záró napja" mezőkben feltüntetett időtartam NEM LEHET teljes hónap, csak annál rövidebb időszak.  Az  "Az génylés kezdő napja"-"Az igénylés záró napja" rovatokban szereplő igénylési időtartam vége nem lehet korábbi, mint annak kezdete, és az "Az igénylés záró napja" mezőben az igénylés záró dátuma a hónap 5,10,15,20,25. napja lehet, vagy az adott hónap utolsó napja.   Ha több jogcímen van igénylés, akkor valamennyi sorban csak ugyanaz a záró dátum lehet!  Ha a negyedév kódkocka jelölt akkor a "TÁMOGATÁSOK IGÉNYLÉSE" menüpontban nem lehet kitöltött az "Az igénylés záró napja" mező rovat. (Hibakód=&lt;M111&gt;)</Msg>
+            <Msg>Ha a bevallási időszak havi (gyakorított támogatási előleg igénylés esetén), az "Az igénylés kezdő napja" és az "Az igénylés záró napja" mezőkben feltüntetett időtartam NEM LEHET teljes hónap, csak annál rövidebb időszak.  Az  "Az génylés kezdő napja"-"Az igénylés záró napja" rovatokban szereplő igénylési időtartam vége nem lehet korábbi, mint annak kezdete, és az "Az igénylés záró napja" mezőben az igénylés záró dátuma a hónap 5,10,15,20,25. napja lehet, vagy az adott hónap utolsó napja.   Ha több jogcímen van igénylés, akkor valamennyi sorban csak ugyanaz a záró dátum lehet!  Ha a negyedév kódkocka mező kitöltött, akkor a "TÁMOGATÁSOK IGÉNYLÉSE" menüpontban nem lehet kitöltött az "Az igénylés záró napja" mező rovat. (Hibakód=&lt;M111&gt;)</Msg>
         </Message>
         <Message id="79" msgLevel="warning">
             <CalcId>253</CalcId>
@@ -8258,7 +8257,7 @@
         </Message>
         <Message id="87" msgLevel="error">
             <CalcId>17951</CalcId>
-            <Msg>[ÁTVEZETÉSI ÉS KIUTALÁSI KÉRELEM] Ha a "Kiutalási adatok" mezőcsoportban az átvezetési kérelem kódkockát jelölte, akkor az " Átvezetési és kiutalási kérelem" mezőcsoportban legalább egy sort ki kell tölteni. Legalább egy sorban kell jóváírandó adónemnek lennie. (Hibakód=&lt;M200&gt;)</Msg>
+            <Msg>[ÁTVEZETÉSI ÉS KIUTALÁSI KÉRELEM] Ha a "Kiutalási adatok" mezőcsoportban az átvezetési kérelem mellékelve mező kitöltött, akkor az " Átvezetési és kiutalási kérelem" mezőcsoportban legalább egy sort ki kell tölteni. Legalább egy sorban kell jóváírandó adónemnek lennie. (Hibakód=&lt;M200&gt;)</Msg>
         </Message>
         <Message id="88" msgLevel="error">
             <CalcId>18239</CalcId>
@@ -8612,26 +8611,26 @@
             <Msg>Az átvezetési mezőcsoportban a terhelendő oldalon az adónem főbizonylati sorszáma és a megadott adónem kódja nem megfelelő. (Hibakód=&lt;v012&gt;)</Msg>
         </Message>
         <Message id="105" msgLevel="warning">
-            <CalcId>100006</CalcId>
-            <CalcId>100007</CalcId>
-            <CalcId>100008</CalcId>
-            <CalcId>100009</CalcId>
-            <CalcId>100010</CalcId>
-            <CalcId>100011</CalcId>
-            <CalcId>100012</CalcId>
-            <CalcId>100013</CalcId>
-            <CalcId>100014</CalcId>
-            <CalcId>100015</CalcId>
-            <CalcId>100016</CalcId>
-            <CalcId>100017</CalcId>
-            <CalcId>100018</CalcId>
-            <CalcId>100019</CalcId>
-            <CalcId>100020</CalcId>
-            <CalcId>100021</CalcId>
-            <CalcId>100022</CalcId>
-            <CalcId>100004</CalcId>
-            <CalcId>100005</CalcId>
-            <CalcId>100023</CalcId>
+            <CalcId>100270</CalcId>
+            <CalcId>100271</CalcId>
+            <CalcId>100272</CalcId>
+            <CalcId>100273</CalcId>
+            <CalcId>100274</CalcId>
+            <CalcId>100275</CalcId>
+            <CalcId>100276</CalcId>
+            <CalcId>100277</CalcId>
+            <CalcId>100278</CalcId>
+            <CalcId>100279</CalcId>
+            <CalcId>100280</CalcId>
+            <CalcId>100281</CalcId>
+            <CalcId>100282</CalcId>
+            <CalcId>100283</CalcId>
+            <CalcId>100284</CalcId>
+            <CalcId>100285</CalcId>
+            <CalcId>100286</CalcId>
+            <CalcId>100268</CalcId>
+            <CalcId>100269</CalcId>
+            <CalcId>100287</CalcId>
             <Msg>Ellenőrizze, hogy valóban ezer forintban adta meg az adatot! (Hibakód=&lt;m005&gt;)</Msg>
         </Message>
         <SearchFieldGroupId>120052</SearchFieldGroupId>
